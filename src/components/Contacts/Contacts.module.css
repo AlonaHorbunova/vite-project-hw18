@@ -1,0 +1,80 @@
+.contactsSection {
+  display: flex;
+  justify-content: space-between;
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.contactInfo {
+  flex: 1;
+  padding-right: 2rem;
+}
+
+.contactList {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0;
+}
+
+.contactList li {
+  margin-bottom: 0.5rem;
+}
+
+.feedbackForm {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-width: 400px;
+}
+
+.feedbackForm input,
+.feedbackForm textarea {
+  padding: 0.75rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.feedbackForm textarea {
+  min-height: 120px;
+}
+
+.feedbackForm button {
+  padding: 0.75rem;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.feedbackForm button:hover {
+  background-color: #0056b3;
+}
+
+.socialLinks {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.socialIcons {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+
+.socialIcons svg {
+  width: 40px;
+  height: 40px;
+  color: #555; 
+  transition: color 0.3s ease; /
+}
+
+
+.socialIcons svg:hover {
+  color: #007bff; 
+}
